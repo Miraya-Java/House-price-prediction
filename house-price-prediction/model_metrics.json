@@ -1,0 +1,1773 @@
+{
+  "generated_at_utc": "2026-12-18T15:24:23.609087+00:00",
+  "dataset_file": "house_cleaned.csv",
+  "currency": "INR",
+  "currency_symbol": "\u20b9",
+  "target_column": "price",
+  "test_size": 0.2,
+  "random_state": 42,
+  "train_rows": 718,
+  "test_rows": 180,
+  "best_model": "Gradient Boosting Regressor",
+  "selection_criterion": "Highest test R2 score (tie-breaker: lowest RMSE)",
+  "models": [
+    {
+      "model": "Gradient Boosting Regressor",
+      "r2": 0.751477527286353,
+      "mae": 13275369.034855938,
+      "rmse": 23804311.15419273
+    },
+    {
+      "model": "Random Forest Regressor",
+      "r2": 0.7088467450023681,
+      "mae": 14620443.433423571,
+      "rmse": 25765205.476242468
+    },
+    {
+      "model": "Ridge Regression",
+      "r2": 0.6408921126578446,
+      "mae": 18283566.090515003,
+      "rmse": 28614440.424431436
+    },
+    {
+      "model": "Linear Regression",
+      "r2": 0.6294992679909789,
+      "mae": 19571255.420645304,
+      "rmse": 29064798.778891075
+    }
+  ],
+  "feature_columns": [
+    "locality",
+    "society",
+    "area",
+    "bedRoom",
+    "bathroom",
+    "balcony",
+    "additionalRoom",
+    "floorNum",
+    "facing",
+    "agePossession"
+  ],
+  "numeric_features": [
+    "area",
+    "bedRoom",
+    "bathroom",
+    "floorNum"
+  ],
+  "categorical_features": [
+    "locality",
+    "society",
+    "balcony",
+    "additionalRoom",
+    "facing",
+    "agePossession"
+  ],
+  "feature_metadata": {
+    "area": {
+      "kind": "numeric",
+      "is_integer": true,
+      "min": 200.0,
+      "max": 22498.0,
+      "median": 1861.0,
+      "mean": 2378.1792873051227,
+      "unique_count": 363,
+      "unique_values": null
+    },
+    "bedRoom": {
+      "kind": "numeric",
+      "is_integer": true,
+      "min": 1.0,
+      "max": 36.0,
+      "median": 4.0,
+      "mean": 5.111358574610245,
+      "unique_count": 21,
+      "unique_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        16.0,
+        18.0,
+        19.0,
+        20.0,
+        21.0,
+        34.0,
+        36.0
+      ]
+    },
+    "bathroom": {
+      "kind": "numeric",
+      "is_integer": true,
+      "min": 1.0,
+      "max": 36.0,
+      "median": 4.0,
+      "mean": 4.844097995545657,
+      "unique_count": 21,
+      "unique_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        16.0,
+        17.0,
+        18.0,
+        20.0,
+        21.0,
+        34.0,
+        36.0
+      ]
+    },
+    "floorNum": {
+      "kind": "numeric",
+      "is_integer": true,
+      "min": 0.0,
+      "max": 51.0,
+      "median": 2.0,
+      "mean": 2.7375,
+      "unique_count": 18,
+      "unique_values": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        16.0,
+        20.0,
+        21.0,
+        27.0,
+        33.0,
+        51.0
+      ]
+    },
+    "locality": {
+      "kind": "categorical",
+      "mode": "DLF Phase 1",
+      "options": [
+        "A Block Sushant Lok Phase 1",
+        "Acharya Puri",
+        "Alipur",
+        "Anand Garden, Sector-105",
+        "Ansal Plaza",
+        "Ansal's Palam Vihar",
+        "Arjun Nagar",
+        "Ashok Vihar",
+        "Ashok Vihar Phase 2",
+        "Ashok Vihar Phase 3",
+        "Ashok Vihar Phase 3 Extension",
+        "B Block Sushant Lok Phase 1",
+        "B1 Block Sector 57 Gurgaon",
+        "Baldev Nagar",
+        "Begampur Khatola",
+        "Bhim Nagar",
+        "Bhimgarh Kheri Phase 3",
+        "Bhondsi",
+        "Bhora Kalan",
+        "Bissar",
+        "Block G Sector-57 Gurgaon",
+        "Block H Ashok Vihar Phase III Extension",
+        "C Block Sushant Lok Phase 1",
+        "DLF Phase 1",
+        "DLF Phase 2",
+        "DLF Phase 3",
+        "DLF Phase 4",
+        "DLF Phase 5",
+        "Damdma",
+        "Daulatabad",
+        "Dayanand Colony",
+        "Devilal Colony",
+        "Dhankot",
+        "Dharam Colony",
+        "Dwarka Expressway Gurgaon",
+        "Farukhnagar",
+        "G block DLF City Phase 1",
+        "Gandhi Nagar",
+        "Garhi Harsaru",
+        "Gopal Nagar, Garhi Ghasita, Sonipat",
+        "Greenwood City",
+        "Gurgaon Faridabad Road",
+        "Gurgaon, Delhi NCR",
+        "Hira Nagar",
+        "Hno 13 Sagar enclave Sura",
+        "Hsiidc Plot Sector 1 Imt Manesar",
+        "IMT Manesar",
+        "Jacobpura",
+        "Jacobpura Near Sadar Bazar",
+        "Jat Colony,Fazilpur/Taj Nagar Road",
+        "Jyoti Park",
+        "Khandsa",
+        "Krishna Colony",
+        "Lajpat Nagar",
+        "Laxman Vihar",
+        "Laxman Vihar Phase 2",
+        "Laxman Vihar, Railway Road,Gurgaon",
+        "Laxmi Garden",
+        "Lucknow",
+        "Madanpuri",
+        "Mahalaxmi Garden, Rajendra Place",
+        "Malibu Town",
+        "Manesar",
+        "Manohar Nagar",
+        "Maruti Kunj",
+        "Mayfield Garden",
+        "Mehrauli Gurgaon Road",
+        "Mianwali Colony",
+        "Mohan Nagar",
+        "Narsinghpur",
+        "Near Khandsa Road",
+        "Near euro international School",
+        "New Basti",
+        "New Colony",
+        "New Jyoti Park",
+        "New Palam Vihar",
+        "New Palam Vihar Phase 1",
+        "New Palam Vihar Phase 2",
+        "Nirvana Country",
+        "Om Nagar",
+        "Palam Vihar",
+        "Palam Vihar Extension",
+        "Park View",
+        "Part 3 Sector 5 Gurgaon",
+        "Patel Nagar",
+        "Pratap Nagar",
+        "Prem Nagar",
+        "Rajendra Park",
+        "Rajiv Chowk",
+        "Rajiv Nagar",
+        "Ram Nagar",
+        "Rattan Garden",
+        "Ravi Nagar",
+        "Rosewood",
+        "Sadar Bazar",
+        "Saraswati Enclave",
+        "Saraswati Vihar",
+        "Sec 3 Bhim Vihar Part 1 Bhimgher Kheri",
+        "Sector 1 Gurgaon",
+        "Sector 103 Gurgaon",
+        "Sector 104 Gurgaon",
+        "Sector 105 Gurgaon",
+        "Sector 106 Gurgaon",
+        "Sector 108 Gurgaon",
+        "Sector 109 Gurgaon",
+        "Sector 10A Gurgaon",
+        "Sector 11 Gurgaon",
+        "Sector 110 Gurgaon",
+        "Sector 111 Gurgaon",
+        "Sector 112 Gurgaon",
+        "Sector 12 Gurgaon",
+        "Sector 12A Gurgaon",
+        "Sector 13 Gurgaon",
+        "Sector 14 Gurgaon",
+        "Sector 15 Gurgaon",
+        "Sector 15 Part 1",
+        "Sector 15 Part 2",
+        "Sector 17 Gurgaon",
+        "Sector 17A Gurgaon",
+        "Sector 17B Gurgaon",
+        "Sector 17C Gurgaon",
+        "Sector 21A Faridabad",
+        "Sector 22 Gurgaon",
+        "Sector 23 Gurgaon",
+        "Sector 23A Gurgaon",
+        "Sector 26 Gurgaon",
+        "Sector 27 Gurgaon",
+        "Sector 28 Gurgaon",
+        "Sector 3 Gurgaon",
+        "Sector 31 Gurgaon",
+        "Sector 33 Gurgaon",
+        "Sector 36 Gurgaon",
+        "Sector 36 Sohna",
+        "Sector 37B Gurgaon",
+        "Sector 37D Gurgaon",
+        "Sector 38 Gurgaon",
+        "Sector 39 Gurgaon",
+        "Sector 3A Gurgaon",
+        "Sector 4 Gurgaon",
+        "Sector 40 Gurgaon",
+        "Sector 41 Gurgaon",
+        "Sector 42 Gurgaon",
+        "Sector 43 Gurgaon",
+        "Sector 45 Gurgaon",
+        "Sector 46 Gurgaon",
+        "Sector 47 Gurgaon",
+        "Sector 48 Gurgaon",
+        "Sector 49 Gurgaon",
+        "Sector 5 Gurgaon",
+        "Sector 50 Gurgaon",
+        "Sector 51 Gurgaon",
+        "Sector 52 Gurgaon",
+        "Sector 53 Gurgaon",
+        "Sector 54 Gurgaon",
+        "Sector 55 Gurgaon",
+        "Sector 56 Gurgaon",
+        "Sector 57 Gurgaon",
+        "Sector 6 Gurgaon",
+        "Sector 60 Gurgaon",
+        "Sector 61 Gurgaon",
+        "Sector 63 Gurgaon",
+        "Sector 63A Gurgaon",
+        "Sector 65 Gurgaon",
+        "Sector 66 Gurgaon",
+        "Sector 67 Gurgaon",
+        "Sector 67A Gurgaon",
+        "Sector 69 Gurgaon",
+        "Sector 7 Gurgaon",
+        "Sector 70A Gurgaon",
+        "Sector 72 Gurgaon",
+        "Sector 73 Gurgaon",
+        "Sector 76 Gurgaon",
+        "Sector 8 Gurgaon",
+        "Sector 81 Gurgaon",
+        "Sector 82 Gurgaon",
+        "Sector 82A Gurgaon",
+        "Sector 83 Gurgaon",
+        "Sector 86 Gurgaon",
+        "Sector 89 Gurgaon",
+        "Sector 9 Gurgaon",
+        "Sector 91 Gurgaon",
+        "Sector 92 Gurgaon",
+        "Sector 93 Gurgaon",
+        "Sector 9A Gurgaon",
+        "Sector 9B Gurgaon",
+        "Sector-33 Sohna",
+        "Shakti Nagar",
+        "Sheetla Colony",
+        "Shivaji Nagar",
+        "Shivji Park Colony",
+        "Shivpuri",
+        "Sohna",
+        "Sohna Gurgaon Road",
+        "Sohna Road",
+        "South City",
+        "South City 1",
+        "Subhash Nagar",
+        "Suncity",
+        "Surat Nagar",
+        "Surat Nagar 1",
+        "Surat Nagar Phase 2",
+        "Surya Vihar",
+        "Sushant Lok Phase 1",
+        "Sushant Lok Phase 2",
+        "Sushant Lok Phase 3",
+        "Tekchand Nagar",
+        "URBAN ESTATE, SECTOR 5",
+        "Uppals Southend",
+        "V Block DLF Phase 3",
+        "Vir Nagar",
+        "Vishnu Garden",
+        "West Rajiv Nagar",
+        "devi lal colony gali no 12 gurgaon nr omkar public school",
+        "laxmna vihar, phase 2",
+        "near nand hospital",
+        "ravi nager basai road",
+        "sector-5 sheetla colony"
+      ]
+    },
+    "society": {
+      "kind": "categorical",
+      "mode": "independent",
+      "options": [
+        "4s aradhya homes",
+        "adani brahma samsara",
+        "aindependentd garden, sector-105",
+        "aindependentt raj estates",
+        "anamika enclave",
+        "ansal api esencia",
+        "ansal api spanish court",
+        "ansal celebrity homes",
+        "ansal esencia sovereign floors",
+        "ansal florence super",
+        "ansal heights",
+        "ansal sushant lok",
+        "ansal sushant lok 2",
+        "ansal sushant lok plots",
+        "ansal sushant residency",
+        "ansals florence villa",
+        "ansals palam vihar",
+        "anshul",
+        "ardee city",
+        "arjun marg/ sector- 26 phase- 1/ golf course road",
+        "ashok vihar phase 3 gurgaon",
+        "ashok vihar phase iii extension",
+        "ats tourmaline",
+        "bestech park view aindependentda",
+        "bhawani enclave",
+        "bhim garh kheri",
+        "bhim nagar society",
+        "birla navya",
+        "bptp astaire gardens",
+        "bptp pedestal",
+        "bptp visionnaire",
+        "central park",
+        "central park flower valley",
+        "central park flower valley cerise floors",
+        "cloudnine cottages",
+        "dlf alameda",
+        "dlf city phase 1",
+        "dlf city plots",
+        "dlf city plots phase 2",
+        "dlf city plots phase 3",
+        "dlf city plots phase 4",
+        "dlf floors phase 3",
+        "dlf garden city floors",
+        "dlf gardencity enclave",
+        "dlf new town heights",
+        "dlf pink town house",
+        "dlf south city 1",
+        "dlf the arbour",
+        "dlf the grove",
+        "eldeco mansionz",
+        "emaar emerald hills",
+        "emaar mgf marbella",
+        "emaar the palm springs",
+        "eros rosewood city",
+        "eros rosewood villas",
+        "experion windchants",
+        "farrukhnagar",
+        "floor wise designer kothi",
+        "godrej meridien",
+        "greenopolis",
+        "grover homes sec 4",
+        "hans enclave",
+        "hero homes",
+        "house number b-34",
+        "housing board colony",
+        "huda",
+        "huda ashok vihar phase",
+        "huda flats",
+        "huda floor",
+        "huda housing board colony",
+        "huda plots",
+        "huda sector-56 gurgaon",
+        "iffco nagar and 17b rwa",
+        "independent",
+        "independent house sector 45",
+        "indiabulls centrum park",
+        "international city by sobha phase 1",
+        "international city by sobha phase 2",
+        "ireo victory valley",
+        "jacob pura",
+        "jacobpura",
+        "jacobpura gurugram",
+        "kothi",
+        "krishna palace",
+        "landmark house",
+        "laxmi garden sector-11",
+        "luxury dlf city floors",
+        "madan puri",
+        "malibu towne",
+        "manohar nagar",
+        "mian wali",
+        "my home",
+        "naman residency",
+        "ninex city",
+        "nirmal enclave, maruti kunj road",
+        "nirvana cedar crest",
+        "nirvana country",
+        "nitin vihar",
+        "not applicable",
+        "nul",
+        "om nagar, sector-11",
+        "palam vihar extension west zone rwa",
+        "prem kunj",
+        "private house",
+        "project housing board colony",
+        "project mianwali colony",
+        "puri diplomatic greens",
+        "raj villas",
+        "rajendra park gurgaon",
+        "rajendra park sec 105",
+        "rattan garden",
+        "rattan vihar rajendra park",
+        "row house",
+        "rwa sector 46",
+        "sai kripa floors 5",
+        "saksham welfare association",
+        "sare crescent parc royal greens phase 1",
+        "satya the hermitage",
+        "satya the legend",
+        "sector 14 rwa",
+        "sector 15 part 2 rwa",
+        "sector 37",
+        "sector 38 rwa",
+        "sector 57 huda",
+        "sector-17c",
+        "sheetla enclave",
+        "shivaji nagar residential",
+        "shivpuri",
+        "shri shyam residency",
+        "signature global city",
+        "signature global city 63a",
+        "signature global city 81",
+        "signature global city 92",
+        "signature global park",
+        "silverglades tarudhan valley golf resort",
+        "smart world gems",
+        "smart world orchard",
+        "sneh vihar",
+        "sobha city",
+        "spaze privy",
+        "ss aaron ville",
+        "ss hibiscus",
+        "suncity avenue 76",
+        "suncity essel towers",
+        "suncity township",
+        "surat nagar phase 2",
+        "surendra homes dayaindependentd colony",
+        "sushant lok 1 builder floors",
+        "tata primanti",
+        "the laburnum",
+        "tulip yellow",
+        "u block dlf phase 3 road no 21",
+        "unitech aspen greens",
+        "unitech deerwood chase",
+        "unitech escape",
+        "unitech espace",
+        "unitech nirvana birch court",
+        "unitech palms south city 1",
+        "unitech south city",
+        "unitech uniworld resorts",
+        "uppal southend",
+        "vatika independent floors",
+        "vatika india next",
+        "vatika signature villas",
+        "vatika sovereign next",
+        "vatika the seven lamps",
+        "vipul tatvam villa",
+        "vipul world"
+      ]
+    },
+    "balcony": {
+      "kind": "categorical",
+      "mode": "3+",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "3+"
+      ]
+    },
+    "additionalRoom": {
+      "kind": "categorical",
+      "mode": "not available",
+      "options": [
+        "not available",
+        "others",
+        "pooja room",
+        "pooja room,others",
+        "pooja room,servant room",
+        "pooja room,servant room,others",
+        "pooja room,servant room,store room",
+        "pooja room,servant room,study room,store room",
+        "pooja room,store room",
+        "pooja room,store room,study room,servant room",
+        "pooja room,study room",
+        "pooja room,study room,others",
+        "pooja room,study room,servant room",
+        "pooja room,study room,servant room,others",
+        "pooja room,study room,servant room,store room",
+        "pooja room,study room,store room",
+        "pooja room,study room,store room,servant room",
+        "servant room",
+        "servant room,others",
+        "servant room,others,pooja room",
+        "servant room,pooja room",
+        "servant room,pooja room,store room",
+        "servant room,store room",
+        "servant room,store room,pooja room",
+        "servant room,store room,study room,pooja room",
+        "servant room,study room",
+        "servant room,study room,pooja room",
+        "servant room,study room,pooja room,store room",
+        "servant room,study room,store room,pooja room",
+        "store room",
+        "store room,pooja room",
+        "store room,pooja room,servant room",
+        "store room,pooja room,servant room,study room",
+        "store room,pooja room,study room",
+        "store room,pooja room,study room,servant room",
+        "store room,servant room",
+        "store room,servant room,pooja room",
+        "store room,servant room,study room,pooja room",
+        "store room,study room,servant room",
+        "study room",
+        "study room,others",
+        "study room,others,servant room",
+        "study room,pooja room",
+        "study room,pooja room,servant room",
+        "study room,pooja room,servant room,store room",
+        "study room,pooja room,store room",
+        "study room,pooja room,store room,servant room",
+        "study room,servant room",
+        "study room,servant room,others",
+        "study room,servant room,pooja room",
+        "study room,servant room,pooja room,store room",
+        "study room,servant room,store room",
+        "study room,servant room,store room,pooja room",
+        "study room,store room",
+        "study room,store room,pooja room",
+        "study room,store room,servant room,pooja room"
+      ]
+    },
+    "facing": {
+      "kind": "categorical",
+      "mode": "Not Specified",
+      "options": [
+        "East",
+        "North",
+        "North-East",
+        "North-West",
+        "Not Specified",
+        "South",
+        "South-East",
+        "South-West",
+        "West"
+      ]
+    },
+    "agePossession": {
+      "kind": "categorical",
+      "mode": "5 to 10 Year Old",
+      "options": [
+        "0 to 1 Year Old",
+        "1 to 5 Year Old",
+        "10+ Year Old",
+        "5 to 10 Year Old",
+        "By 2027",
+        "Dec 2023",
+        "Dec 2024",
+        "Jan 2024",
+        "Jun 2024",
+        "Oct 2023",
+        "Oct 2024",
+        "Under Construction",
+        "Within 3 months",
+        "Within 6 months",
+        "undefined"
+      ]
+    }
+  },
+  "locality_society_map": {
+    "A Block Sushant Lok Phase 1": [
+      "independent"
+    ],
+    "Acharya Puri": [
+      "independent"
+    ],
+    "Alipur": [
+      "independent"
+    ],
+    "Anand Garden, Sector-105": [
+      "aindependentd garden, sector-105"
+    ],
+    "Ansal Plaza": [
+      "independent"
+    ],
+    "Ansal's Palam Vihar": [
+      "independent"
+    ],
+    "Arjun Nagar": [
+      "independent"
+    ],
+    "Ashok Vihar": [
+      "independent"
+    ],
+    "Ashok Vihar Phase 2": [
+      "independent"
+    ],
+    "Ashok Vihar Phase 3": [
+      "independent"
+    ],
+    "Ashok Vihar Phase 3 Extension": [
+      "ashok vihar phase 3 gurgaon",
+      "ashok vihar phase iii extension",
+      "independent"
+    ],
+    "B Block Sushant Lok Phase 1": [
+      "independent"
+    ],
+    "B1 Block Sector 57 Gurgaon": [
+      "independent"
+    ],
+    "Baldev Nagar": [
+      "independent"
+    ],
+    "Begampur Khatola": [
+      "independent"
+    ],
+    "Bhim Nagar": [
+      "independent"
+    ],
+    "Bhimgarh Kheri Phase 3": [
+      "independent"
+    ],
+    "Bhondsi": [
+      "independent",
+      "nirmal enclave, maruti kunj road"
+    ],
+    "Bhora Kalan": [
+      "independent"
+    ],
+    "Bissar": [
+      "silverglades tarudhan valley golf resort"
+    ],
+    "Block G Sector-57 Gurgaon": [
+      "independent"
+    ],
+    "Block H Ashok Vihar Phase III Extension": [
+      "independent"
+    ],
+    "C Block Sushant Lok Phase 1": [
+      "independent"
+    ],
+    "DLF Phase 1": [
+      "arjun marg/ sector- 26 phase- 1/ golf course road",
+      "dlf city plots",
+      "independent",
+      "luxury dlf city floors"
+    ],
+    "DLF Phase 2": [
+      "dlf city plots phase 2",
+      "floor wise designer kothi",
+      "independent",
+      "nul"
+    ],
+    "DLF Phase 3": [
+      "dlf city plots phase 3",
+      "dlf floors phase 3",
+      "dlf pink town house",
+      "independent",
+      "u block dlf phase 3 road no 21"
+    ],
+    "DLF Phase 4": [
+      "dlf city plots phase 4",
+      "independent",
+      "nul"
+    ],
+    "DLF Phase 5": [
+      "independent"
+    ],
+    "Damdma": [
+      "independent"
+    ],
+    "Daulatabad": [
+      "independent"
+    ],
+    "Dayanand Colony": [
+      "independent"
+    ],
+    "Devilal Colony": [
+      "independent"
+    ],
+    "Dhankot": [
+      "independent"
+    ],
+    "Dharam Colony": [
+      "independent"
+    ],
+    "Dwarka Expressway Gurgaon": [
+      "rattan vihar rajendra park"
+    ],
+    "Farukhnagar": [
+      "independent"
+    ],
+    "G block DLF City Phase 1": [
+      "independent"
+    ],
+    "Gandhi Nagar": [
+      "independent"
+    ],
+    "Garhi Harsaru": [
+      "independent"
+    ],
+    "Gopal Nagar, Garhi Ghasita, Sonipat": [
+      "independent"
+    ],
+    "Greenwood City": [
+      "independent"
+    ],
+    "Gurgaon Faridabad Road": [
+      "independent"
+    ],
+    "Gurgaon, Delhi NCR": [
+      "independent"
+    ],
+    "Hira Nagar": [
+      "independent"
+    ],
+    "Hno 13 Sagar enclave Sura": [
+      "independent"
+    ],
+    "Hsiidc Plot Sector 1 Imt Manesar": [
+      "independent"
+    ],
+    "IMT Manesar": [
+      "independent"
+    ],
+    "Jacobpura": [
+      "independent",
+      "jacob pura",
+      "jacobpura"
+    ],
+    "Jacobpura Near Sadar Bazar": [
+      "jacobpura gurugram"
+    ],
+    "Jat Colony,Fazilpur/Taj Nagar Road": [
+      "farrukhnagar"
+    ],
+    "Jyoti Park": [
+      "independent"
+    ],
+    "Khandsa": [
+      "independent"
+    ],
+    "Krishna Colony": [
+      "independent"
+    ],
+    "Lajpat Nagar": [
+      "independent"
+    ],
+    "Laxman Vihar": [
+      "huda ashok vihar phase",
+      "independent",
+      "naman residency",
+      "not applicable"
+    ],
+    "Laxman Vihar Phase 2": [
+      "independent"
+    ],
+    "Laxman Vihar, Railway Road,Gurgaon": [
+      "independent"
+    ],
+    "Laxmi Garden": [
+      "independent",
+      "laxmi garden sector-11"
+    ],
+    "Lucknow": [
+      "dlf garden city floors"
+    ],
+    "Madanpuri": [
+      "independent",
+      "madan puri"
+    ],
+    "Mahalaxmi Garden, Rajendra Place": [
+      "independent"
+    ],
+    "Malibu Town": [
+      "independent",
+      "malibu towne"
+    ],
+    "Manesar": [
+      "independent"
+    ],
+    "Manohar Nagar": [
+      "independent",
+      "manohar nagar"
+    ],
+    "Maruti Kunj": [
+      "bhawani enclave",
+      "independent"
+    ],
+    "Mayfield Garden": [
+      "independent"
+    ],
+    "Mehrauli Gurgaon Road": [
+      "independent"
+    ],
+    "Mianwali Colony": [
+      "independent",
+      "mian wali",
+      "project mianwali colony"
+    ],
+    "Mohan Nagar": [
+      "independent"
+    ],
+    "Narsinghpur": [
+      "sector 37"
+    ],
+    "Near Khandsa Road": [
+      "om nagar, sector-11"
+    ],
+    "Near euro international School": [
+      "independent"
+    ],
+    "New Basti": [
+      "independent"
+    ],
+    "New Colony": [
+      "independent",
+      "rattan garden"
+    ],
+    "New Jyoti Park": [
+      "independent"
+    ],
+    "New Palam Vihar": [
+      "independent",
+      "my home"
+    ],
+    "New Palam Vihar Phase 1": [
+      "independent"
+    ],
+    "New Palam Vihar Phase 2": [
+      "independent"
+    ],
+    "Nirvana Country": [
+      "independent",
+      "nirvana cedar crest",
+      "unitech aspen greens",
+      "unitech deerwood chase",
+      "unitech escape",
+      "unitech espace",
+      "unitech nirvana birch court"
+    ],
+    "Om Nagar": [
+      "independent"
+    ],
+    "Palam Vihar": [
+      "ansal api spanish court",
+      "ansal celebrity homes",
+      "ansals palam vihar",
+      "independent"
+    ],
+    "Palam Vihar Extension": [
+      "independent",
+      "palam vihar extension west zone rwa"
+    ],
+    "Park View": [
+      "ansal esencia sovereign floors"
+    ],
+    "Part 3 Sector 5 Gurgaon": [
+      "independent"
+    ],
+    "Patel Nagar": [
+      "independent"
+    ],
+    "Pratap Nagar": [
+      "independent"
+    ],
+    "Prem Nagar": [
+      "independent"
+    ],
+    "Rajendra Park": [
+      "independent",
+      "rajendra park gurgaon",
+      "row house"
+    ],
+    "Rajiv Chowk": [
+      "hans enclave"
+    ],
+    "Rajiv Nagar": [
+      "independent"
+    ],
+    "Ram Nagar": [
+      "independent"
+    ],
+    "Rattan Garden": [
+      "rattan garden"
+    ],
+    "Ravi Nagar": [
+      "independent"
+    ],
+    "Rosewood": [
+      "independent"
+    ],
+    "Sadar Bazar": [
+      "krishna palace"
+    ],
+    "Saraswati Enclave": [
+      "independent"
+    ],
+    "Saraswati Vihar": [
+      "housing board colony",
+      "independent",
+      "project housing board colony"
+    ],
+    "Sec 3 Bhim Vihar Part 1 Bhimgher Kheri": [
+      "independent"
+    ],
+    "Sector 1 Gurgaon": [
+      "independent"
+    ],
+    "Sector 103 Gurgaon": [
+      "independent",
+      "indiabulls centrum park",
+      "satya the hermitage"
+    ],
+    "Sector 104 Gurgaon": [
+      "hero homes"
+    ],
+    "Sector 105 Gurgaon": [
+      "independent"
+    ],
+    "Sector 106 Gurgaon": [
+      "godrej meridien"
+    ],
+    "Sector 108 Gurgaon": [
+      "independent",
+      "sobha city"
+    ],
+    "Sector 109 Gurgaon": [
+      "ats tourmaline",
+      "independent",
+      "international city by sobha phase 1",
+      "international city by sobha phase 2"
+    ],
+    "Sector 10A Gurgaon": [
+      "independent"
+    ],
+    "Sector 11 Gurgaon": [
+      "independent",
+      "sai kripa floors 5"
+    ],
+    "Sector 110 Gurgaon": [
+      "independent"
+    ],
+    "Sector 111 Gurgaon": [
+      "puri diplomatic greens"
+    ],
+    "Sector 112 Gurgaon": [
+      "experion windchants"
+    ],
+    "Sector 12 Gurgaon": [
+      "anamika enclave"
+    ],
+    "Sector 12A Gurgaon": [
+      "independent"
+    ],
+    "Sector 13 Gurgaon": [
+      "independent"
+    ],
+    "Sector 14 Gurgaon": [
+      "independent",
+      "sector 14 rwa"
+    ],
+    "Sector 15 Gurgaon": [
+      "sector 15 part 2 rwa"
+    ],
+    "Sector 15 Part 1": [
+      "independent"
+    ],
+    "Sector 15 Part 2": [
+      "independent"
+    ],
+    "Sector 17 Gurgaon": [
+      "iffco nagar and 17b rwa",
+      "independent"
+    ],
+    "Sector 17A Gurgaon": [
+      "independent"
+    ],
+    "Sector 17B Gurgaon": [
+      "independent",
+      "kothi"
+    ],
+    "Sector 17C Gurgaon": [
+      "sector-17c"
+    ],
+    "Sector 21A Faridabad": [
+      "independent"
+    ],
+    "Sector 22 Gurgaon": [
+      "independent",
+      "saksham welfare association"
+    ],
+    "Sector 23 Gurgaon": [
+      "independent"
+    ],
+    "Sector 23A Gurgaon": [
+      "independent"
+    ],
+    "Sector 26 Gurgaon": [
+      "dlf city phase 1",
+      "independent"
+    ],
+    "Sector 27 Gurgaon": [
+      "independent"
+    ],
+    "Sector 28 Gurgaon": [
+      "suncity essel towers"
+    ],
+    "Sector 3 Gurgaon": [
+      "bhim garh kheri",
+      "independent"
+    ],
+    "Sector 31 Gurgaon": [
+      "huda housing board colony",
+      "independent",
+      "project housing board colony"
+    ],
+    "Sector 33 Gurgaon": [
+      "nitin vihar",
+      "unitech uniworld resorts"
+    ],
+    "Sector 36 Gurgaon": [
+      "independent"
+    ],
+    "Sector 36 Sohna": [
+      "independent"
+    ],
+    "Sector 37B Gurgaon": [
+      "independent"
+    ],
+    "Sector 37D Gurgaon": [
+      "independent",
+      "signature global city"
+    ],
+    "Sector 38 Gurgaon": [
+      "huda",
+      "huda floor",
+      "independent",
+      "sector 38 rwa"
+    ],
+    "Sector 39 Gurgaon": [
+      "independent"
+    ],
+    "Sector 3A Gurgaon": [
+      "independent"
+    ],
+    "Sector 4 Gurgaon": [
+      "grover homes sec 4",
+      "independent"
+    ],
+    "Sector 40 Gurgaon": [
+      "independent",
+      "independent house sector 45"
+    ],
+    "Sector 41 Gurgaon": [
+      "independent"
+    ],
+    "Sector 42 Gurgaon": [
+      "central park"
+    ],
+    "Sector 43 Gurgaon": [
+      "landmark house"
+    ],
+    "Sector 45 Gurgaon": [
+      "independent"
+    ],
+    "Sector 46 Gurgaon": [
+      "independent",
+      "rwa sector 46"
+    ],
+    "Sector 47 Gurgaon": [
+      "independent"
+    ],
+    "Sector 48 Gurgaon": [
+      "eldeco mansionz",
+      "independent",
+      "vipul tatvam villa",
+      "vipul world"
+    ],
+    "Sector 49 Gurgaon": [
+      "eros rosewood city",
+      "eros rosewood villas"
+    ],
+    "Sector 5 Gurgaon": [
+      "house number b-34",
+      "independent",
+      "sheetla enclave"
+    ],
+    "Sector 50 Gurgaon": [
+      "independent",
+      "nirvana country",
+      "ss hibiscus",
+      "unitech south city"
+    ],
+    "Sector 51 Gurgaon": [
+      "independent"
+    ],
+    "Sector 52 Gurgaon": [
+      "ardee city",
+      "raj villas"
+    ],
+    "Sector 53 Gurgaon": [
+      "independent"
+    ],
+    "Sector 54 Gurgaon": [
+      "dlf the grove",
+      "emaar the palm springs",
+      "independent",
+      "suncity township"
+    ],
+    "Sector 55 Gurgaon": [
+      "independent",
+      "private house"
+    ],
+    "Sector 56 Gurgaon": [
+      "ansal sushant lok 2",
+      "huda plots",
+      "huda sector-56 gurgaon",
+      "independent"
+    ],
+    "Sector 57 Gurgaon": [
+      "ansal florence super",
+      "independent",
+      "satya the legend",
+      "sector 57 huda"
+    ],
+    "Sector 6 Gurgaon": [
+      "anshul",
+      "bhim nagar society",
+      "independent",
+      "surendra homes dayaindependentd colony"
+    ],
+    "Sector 60 Gurgaon": [
+      "adani brahma samsara"
+    ],
+    "Sector 61 Gurgaon": [
+      "smart world orchard"
+    ],
+    "Sector 63 Gurgaon": [
+      "dlf the arbour",
+      "signature global city 63a"
+    ],
+    "Sector 63A Gurgaon": [
+      "aindependentt raj estates",
+      "birla navya"
+    ],
+    "Sector 65 Gurgaon": [
+      "emaar emerald hills"
+    ],
+    "Sector 66 Gurgaon": [
+      "emaar mgf marbella"
+    ],
+    "Sector 67 Gurgaon": [
+      "ansal api esencia",
+      "independent",
+      "ireo victory valley"
+    ],
+    "Sector 67A Gurgaon": [
+      "4s aradhya homes"
+    ],
+    "Sector 69 Gurgaon": [
+      "independent",
+      "tulip yellow"
+    ],
+    "Sector 7 Gurgaon": [
+      "huda flats",
+      "independent"
+    ],
+    "Sector 70A Gurgaon": [
+      "bptp astaire gardens",
+      "bptp pedestal",
+      "bptp visionnaire",
+      "independent"
+    ],
+    "Sector 72 Gurgaon": [
+      "spaze privy",
+      "tata primanti"
+    ],
+    "Sector 73 Gurgaon": [
+      "dlf alameda"
+    ],
+    "Sector 76 Gurgaon": [
+      "ninex city",
+      "suncity avenue 76"
+    ],
+    "Sector 8 Gurgaon": [
+      "independent"
+    ],
+    "Sector 81 Gurgaon": [
+      "bestech park view aindependentda",
+      "independent",
+      "signature global city 81"
+    ],
+    "Sector 82 Gurgaon": [
+      "independent",
+      "vatika independent floors",
+      "vatika india next",
+      "vatika signature villas",
+      "vatika the seven lamps"
+    ],
+    "Sector 82A Gurgaon": [
+      "vatika sovereign next"
+    ],
+    "Sector 83 Gurgaon": [
+      "vatika india next"
+    ],
+    "Sector 86 Gurgaon": [
+      "dlf new town heights"
+    ],
+    "Sector 89 Gurgaon": [
+      "greenopolis",
+      "smart world gems"
+    ],
+    "Sector 9 Gurgaon": [
+      "independent"
+    ],
+    "Sector 91 Gurgaon": [
+      "dlf new town heights",
+      "independent"
+    ],
+    "Sector 92 Gurgaon": [
+      "ansal heights",
+      "independent",
+      "sare crescent parc royal greens phase 1",
+      "signature global city 92"
+    ],
+    "Sector 93 Gurgaon": [
+      "dlf gardencity enclave"
+    ],
+    "Sector 9A Gurgaon": [
+      "independent"
+    ],
+    "Sector 9B Gurgaon": [
+      "independent"
+    ],
+    "Sector-33 Sohna": [
+      "central park flower valley",
+      "central park flower valley cerise floors"
+    ],
+    "Shakti Nagar": [
+      "independent"
+    ],
+    "Sheetla Colony": [
+      "independent"
+    ],
+    "Shivaji Nagar": [
+      "independent",
+      "not applicable",
+      "shivaji nagar residential"
+    ],
+    "Shivji Park Colony": [
+      "independent"
+    ],
+    "Shivpuri": [
+      "independent",
+      "shivpuri"
+    ],
+    "Sohna": [
+      "independent",
+      "signature global park"
+    ],
+    "Sohna Gurgaon Road": [
+      "independent"
+    ],
+    "Sohna Road": [
+      "cloudnine cottages",
+      "independent",
+      "prem kunj",
+      "sneh vihar"
+    ],
+    "South City": [
+      "nirvana country"
+    ],
+    "South City 1": [
+      "dlf south city 1",
+      "independent",
+      "unitech palms south city 1"
+    ],
+    "Subhash Nagar": [
+      "independent"
+    ],
+    "Suncity": [
+      "independent"
+    ],
+    "Surat Nagar": [
+      "independent"
+    ],
+    "Surat Nagar 1": [
+      "independent",
+      "shri shyam residency"
+    ],
+    "Surat Nagar Phase 2": [
+      "surat nagar phase 2"
+    ],
+    "Surya Vihar": [
+      "independent"
+    ],
+    "Sushant Lok Phase 1": [
+      "ansal sushant lok",
+      "ansal sushant lok plots",
+      "independent",
+      "sushant lok 1 builder floors",
+      "the laburnum"
+    ],
+    "Sushant Lok Phase 2": [
+      "independent"
+    ],
+    "Sushant Lok Phase 3": [
+      "ansal sushant residency",
+      "ansals florence villa",
+      "independent"
+    ],
+    "Tekchand Nagar": [
+      "independent"
+    ],
+    "URBAN ESTATE, SECTOR 5": [
+      "independent"
+    ],
+    "Uppals Southend": [
+      "independent",
+      "ss aaron ville",
+      "uppal southend"
+    ],
+    "V Block DLF Phase 3": [
+      "independent"
+    ],
+    "Vir Nagar": [
+      "independent"
+    ],
+    "Vishnu Garden": [
+      "independent"
+    ],
+    "West Rajiv Nagar": [
+      "independent"
+    ],
+    "devi lal colony gali no 12 gurgaon nr omkar public school": [
+      "independent"
+    ],
+    "laxmna vihar, phase 2": [
+      "independent"
+    ],
+    "near nand hospital": [
+      "rajendra park sec 105"
+    ],
+    "ravi nager basai road": [
+      "independent"
+    ],
+    "sector-5 sheetla colony": [
+      "independent"
+    ]
+  },
+  "locality_median_price": {
+    "A Block Sushant Lok Phase 1": 78500000.0,
+    "Acharya Puri": 19850000.0,
+    "Alipur": 1300000.0,
+    "Anand Garden, Sector-105": 11000000.0,
+    "Ansal Plaza": 34500000.0,
+    "Ansal's Palam Vihar": 72000000.0,
+    "Arjun Nagar": 6200000.0,
+    "Ashok Vihar": 12000000.0,
+    "Ashok Vihar Phase 2": 9250000.0,
+    "Ashok Vihar Phase 3": 5000000.0,
+    "Ashok Vihar Phase 3 Extension": 7750000.0,
+    "B Block Sushant Lok Phase 1": 84900000.0,
+    "B1 Block Sector 57 Gurgaon": 37000000.0,
+    "Baldev Nagar": 4500000.0,
+    "Begampur Khatola": 7000000.0,
+    "Bhim Nagar": 6600000.0,
+    "Bhimgarh Kheri Phase 3": 5800000.0,
+    "Bhondsi": 4400000.0,
+    "Bhora Kalan": 1500000.0,
+    "Bissar": 33250000.0,
+    "Block G Sector-57 Gurgaon": 13500000.0,
+    "Block H Ashok Vihar Phase III Extension": 8500000.0,
+    "C Block Sushant Lok Phase 1": 57500000.0,
+    "DLF Phase 1": 141250000.0,
+    "DLF Phase 2": 97000000.0,
+    "DLF Phase 3": 32500000.0,
+    "DLF Phase 4": 105000000.0,
+    "DLF Phase 5": 57500000.0,
+    "Damdma": 1800000.0,
+    "Daulatabad": 7000000.0,
+    "Dayanand Colony": 8750000.0,
+    "Devilal Colony": 5500000.0,
+    "Dhankot": 7000000.0,
+    "Dharam Colony": 7000000.0,
+    "Dwarka Expressway Gurgaon": 8500000.0,
+    "Farukhnagar": 14100000.0,
+    "G block DLF City Phase 1": 56000000.0,
+    "Gandhi Nagar": 10750000.0,
+    "Garhi Harsaru": 3200000.0,
+    "Gopal Nagar, Garhi Ghasita, Sonipat": 10000000.0,
+    "Greenwood City": 100000000.0,
+    "Gurgaon Faridabad Road": 3500000.0,
+    "Gurgaon, Delhi NCR": 10000000.0,
+    "Hira Nagar": 7500000.0,
+    "Hno 13 Sagar enclave Sura": 8500000.0,
+    "Hsiidc Plot Sector 1 Imt Manesar": 100000000.0,
+    "IMT Manesar": 8000000.0,
+    "Jacobpura": 5300000.0,
+    "Jacobpura Near Sadar Bazar": 13000000.0,
+    "Jat Colony,Fazilpur/Taj Nagar Road": 6000000.0,
+    "Jyoti Park": 11600000.0,
+    "Khandsa": 4500000.0,
+    "Krishna Colony": 12050000.0,
+    "Lajpat Nagar": 35000000.0,
+    "Laxman Vihar": 6500000.0,
+    "Laxman Vihar Phase 2": 7600000.0,
+    "Laxman Vihar, Railway Road,Gurgaon": 3800000.0,
+    "Laxmi Garden": 15000000.0,
+    "Lucknow": 40000000.0,
+    "Madanpuri": 9250000.0,
+    "Mahalaxmi Garden, Rajendra Place": 3800000.0,
+    "Malibu Town": 53450000.0,
+    "Manesar": 15500000.0,
+    "Manohar Nagar": 30750000.0,
+    "Maruti Kunj": 6500000.0,
+    "Mayfield Garden": 29500000.0,
+    "Mehrauli Gurgaon Road": 80000000.0,
+    "Mianwali Colony": 17000000.0,
+    "Mohan Nagar": 8600000.0,
+    "Narsinghpur": 5500000.0,
+    "Near Khandsa Road": 6000000.0,
+    "Near euro international School": 17000000.0,
+    "New Basti": 15150000.0,
+    "New Colony": 14250000.0,
+    "New Jyoti Park": 11500000.0,
+    "New Palam Vihar": 6700000.0,
+    "New Palam Vihar Phase 1": 14750000.0,
+    "New Palam Vihar Phase 2": 25000000.0,
+    "Nirvana Country": 100500000.0,
+    "Om Nagar": 8000000.0,
+    "Palam Vihar": 49700000.0,
+    "Palam Vihar Extension": 6500000.0,
+    "Park View": 10500000.0,
+    "Part 3 Sector 5 Gurgaon": 31200000.0,
+    "Patel Nagar": 14350000.0,
+    "Pratap Nagar": 17500000.0,
+    "Prem Nagar": 45000000.0,
+    "Rajendra Park": 11500000.0,
+    "Rajiv Chowk": 20000000.0,
+    "Rajiv Nagar": 15000000.0,
+    "Ram Nagar": 5800000.0,
+    "Rattan Garden": 11000000.0,
+    "Ravi Nagar": 7600000.0,
+    "Rosewood": 28750000.0,
+    "Sadar Bazar": 13000000.0,
+    "Saraswati Enclave": 4500000.0,
+    "Saraswati Vihar": 25800000.0,
+    "Sec 3 Bhim Vihar Part 1 Bhimgher Kheri": 5800000.0,
+    "Sector 1 Gurgaon": 33000000.0,
+    "Sector 103 Gurgaon": 32000000.0,
+    "Sector 104 Gurgaon": 19500000.0,
+    "Sector 105 Gurgaon": 6500000.0,
+    "Sector 106 Gurgaon": 56000000.0,
+    "Sector 108 Gurgaon": 17000000.0,
+    "Sector 109 Gurgaon": 62750000.0,
+    "Sector 10A Gurgaon": 36000000.0,
+    "Sector 11 Gurgaon": 23500000.0,
+    "Sector 110 Gurgaon": 3400000.0000000005,
+    "Sector 111 Gurgaon": 90000000.0,
+    "Sector 112 Gurgaon": 79900000.0,
+    "Sector 12 Gurgaon": 60000000.0,
+    "Sector 12A Gurgaon": 27500000.0,
+    "Sector 13 Gurgaon": 15000000.0,
+    "Sector 14 Gurgaon": 55000000.0,
+    "Sector 15 Gurgaon": 100000000.0,
+    "Sector 15 Part 1": 41000000.0,
+    "Sector 15 Part 2": 43250000.0,
+    "Sector 17 Gurgaon": 35000000.0,
+    "Sector 17A Gurgaon": 38700000.0,
+    "Sector 17B Gurgaon": 72000000.0,
+    "Sector 17C Gurgaon": 30500000.0,
+    "Sector 21A Faridabad": 57000000.0,
+    "Sector 22 Gurgaon": 47250000.0,
+    "Sector 23 Gurgaon": 50000000.0,
+    "Sector 23A Gurgaon": 51000000.0,
+    "Sector 26 Gurgaon": 55000000.0,
+    "Sector 27 Gurgaon": 80000000.0,
+    "Sector 28 Gurgaon": 74750000.0,
+    "Sector 3 Gurgaon": 9000000.0,
+    "Sector 31 Gurgaon": 42500000.0,
+    "Sector 33 Gurgaon": 95000000.0,
+    "Sector 36 Gurgaon": 7500000.0,
+    "Sector 36 Sohna": 6600000.0,
+    "Sector 37B Gurgaon": 9500000.0,
+    "Sector 37D Gurgaon": 12700000.0,
+    "Sector 38 Gurgaon": 37000000.0,
+    "Sector 39 Gurgaon": 18000000.0,
+    "Sector 3A Gurgaon": 5500000.0,
+    "Sector 4 Gurgaon": 32500000.0,
+    "Sector 40 Gurgaon": 50000000.0,
+    "Sector 41 Gurgaon": 16500000.0,
+    "Sector 42 Gurgaon": 65000000.0,
+    "Sector 43 Gurgaon": 27500000.0,
+    "Sector 45 Gurgaon": 44900000.0,
+    "Sector 46 Gurgaon": 42500000.0,
+    "Sector 47 Gurgaon": 51500000.0,
+    "Sector 48 Gurgaon": 75000000.0,
+    "Sector 49 Gurgaon": 28000000.0,
+    "Sector 5 Gurgaon": 35000000.0,
+    "Sector 50 Gurgaon": 111250000.0,
+    "Sector 51 Gurgaon": 22500000.0,
+    "Sector 52 Gurgaon": 55000000.0,
+    "Sector 53 Gurgaon": 43250000.0,
+    "Sector 54 Gurgaon": 98500000.0,
+    "Sector 55 Gurgaon": 53000000.0,
+    "Sector 56 Gurgaon": 40000000.0,
+    "Sector 57 Gurgaon": 50250000.0,
+    "Sector 6 Gurgaon": 7500000.0,
+    "Sector 60 Gurgaon": 180200000.0,
+    "Sector 61 Gurgaon": 20099999.999999996,
+    "Sector 63 Gurgaon": 50000000.0,
+    "Sector 63A Gurgaon": 61750000.0,
+    "Sector 65 Gurgaon": 125000000.0,
+    "Sector 66 Gurgaon": 120000000.0,
+    "Sector 67 Gurgaon": 42300000.0,
+    "Sector 67A Gurgaon": 18300000.0,
+    "Sector 69 Gurgaon": 18750000.0,
+    "Sector 7 Gurgaon": 22750000.0,
+    "Sector 70A Gurgaon": 43100000.0,
+    "Sector 72 Gurgaon": 58000000.0,
+    "Sector 73 Gurgaon": 170000000.0,
+    "Sector 76 Gurgaon": 12500000.0,
+    "Sector 8 Gurgaon": 5900000.0,
+    "Sector 81 Gurgaon": 8900000.0,
+    "Sector 82 Gurgaon": 57500000.0,
+    "Sector 82A Gurgaon": 38500000.0,
+    "Sector 83 Gurgaon": 17000000.0,
+    "Sector 86 Gurgaon": 25000000.0,
+    "Sector 89 Gurgaon": 9750000.0,
+    "Sector 9 Gurgaon": 33000000.0,
+    "Sector 91 Gurgaon": 30500000.0,
+    "Sector 92 Gurgaon": 13250000.0,
+    "Sector 93 Gurgaon": 13000000.0,
+    "Sector 9A Gurgaon": 45000000.0,
+    "Sector 9B Gurgaon": 3600000.0,
+    "Sector-33 Sohna": 12500000.0,
+    "Shakti Nagar": 13500000.0,
+    "Sheetla Colony": 11750000.0,
+    "Shivaji Nagar": 27900000.0,
+    "Shivji Park Colony": 4900000.0,
+    "Shivpuri": 24150000.0,
+    "Sohna": 11750000.0,
+    "Sohna Gurgaon Road": 14100000.0,
+    "Sohna Road": 12000000.0,
+    "South City": 160000000.0,
+    "South City 1": 81250000.0,
+    "Subhash Nagar": 14000000.0,
+    "Suncity": 45050000.0,
+    "Surat Nagar": 8300000.0,
+    "Surat Nagar 1": 6000000.0,
+    "Surat Nagar Phase 2": 3600000.0,
+    "Surya Vihar": 6000000.0,
+    "Sushant Lok Phase 1": 55000000.0,
+    "Sushant Lok Phase 2": 38500000.0,
+    "Sushant Lok Phase 3": 46500000.0,
+    "Tekchand Nagar": 9000000.0,
+    "URBAN ESTATE, SECTOR 5": 37500000.0,
+    "Uppals Southend": 66250000.0,
+    "V Block DLF Phase 3": 60000000.0,
+    "Vir Nagar": 7800000.0,
+    "Vishnu Garden": 5550000.0,
+    "West Rajiv Nagar": 13550000.0,
+    "devi lal colony gali no 12 gurgaon nr omkar public school": 3700000.0,
+    "laxmna vihar, phase 2": 3800000.0,
+    "near nand hospital": 8000000.0,
+    "ravi nager basai road": 18000000.0,
+    "sector-5 sheetla colony": 3000000.0
+  },
+  "overall_median_price_inr": 37750000.0,
+  "inspection": {
+    "raw_rows": 964,
+    "raw_columns": 20,
+    "columns": [
+      "property_name",
+      "property_type",
+      "society",
+      "price",
+      "price_per_sqft",
+      "area",
+      "areaWithType",
+      "bedRoom",
+      "bathroom",
+      "balcony",
+      "additionalRoom",
+      "address",
+      "floorNum",
+      "facing",
+      "agePossession",
+      "nearbyLocations",
+      "description",
+      "furnishDetails",
+      "features",
+      "rating"
+    ],
+    "dtypes": {
+      "property_name": "str",
+      "property_type": "str",
+      "society": "str",
+      "price": "float64",
+      "price_per_sqft": "float64",
+      "area": "float64",
+      "areaWithType": "str",
+      "bedRoom": "int64",
+      "bathroom": "int64",
+      "balcony": "str",
+      "additionalRoom": "str",
+      "address": "str",
+      "floorNum": "float64",
+      "facing": "str",
+      "agePossession": "str",
+      "nearbyLocations": "str",
+      "description": "str",
+      "furnishDetails": "str",
+      "features": "str",
+      "rating": "str"
+    },
+    "missing_values": {
+      "property_name": 0,
+      "property_type": 0,
+      "society": 0,
+      "price": 19,
+      "price_per_sqft": 19,
+      "area": 19,
+      "areaWithType": 0,
+      "bedRoom": 0,
+      "bathroom": 0,
+      "balcony": 0,
+      "additionalRoom": 0,
+      "address": 5,
+      "floorNum": 19,
+      "facing": 303,
+      "agePossession": 0,
+      "nearbyLocations": 116,
+      "description": 0,
+      "furnishDetails": 235,
+      "features": 302,
+      "rating": 121
+    },
+    "duplicate_rows": 0
+  },
+  "cleaning": {
+    "initial_rows": 964,
+    "duplicates_removed": 0,
+    "missing_target_or_area_removed": 19,
+    "non_positive_removed": 0,
+    "area_outliers_removed": 47,
+    "min_valid_area_sqft": 200.0,
+    "max_valid_area_sqft": 25000.0,
+    "price_unit": "INR (converted from Crores using 1 Crore = 10,000,000 INR)",
+    "final_rows": 898,
+    "dropped_columns": {
+      "price_per_sqft": "Derived directly from (price * 1e7) / area (target leakage).",
+      "property_type": "Constant single value ('house') across all rows.",
+      "property_name": "Replaced by extracted 'locality' feature.",
+      "areaWithType": "Semi-structured text duplicating numeric 'area'.",
+      "address": "High-cardinality street address text; superseded by 'locality'.",
+      "nearbyLocations": "High-cardinality list text string.",
+      "description": "Free-text listing description.",
+      "furnishDetails": "High-cardinality JSON-like furnishing list string.",
+      "features": "High-cardinality JSON-like amenity list string.",
+      "rating": "High-cardinality nested rating list string."
+    }
+  }
+}
